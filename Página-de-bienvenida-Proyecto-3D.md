@@ -1,0 +1,1 @@
+Bienvenidos al wiki del proyecto ProgPICs_3D!. Aquí pueden compartir documentación y archivos relevantes para el proyecto.
