@@ -9,3 +9,7 @@
 
 
 **Etapa de potencia:**
+
+
+
+**Tipo de comunicación:**
