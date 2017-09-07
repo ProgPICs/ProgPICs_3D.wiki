@@ -13,3 +13,5 @@
 
 
 **Tipo de comunicación:**
+
+**Microcontrolador:**
