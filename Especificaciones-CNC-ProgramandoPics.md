@@ -6,7 +6,7 @@
 
 
 **Motores:**
-
+* Nema 23
 
 
 
